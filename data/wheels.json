@@ -1,0 +1,26 @@
+[
+  {
+    "id": "main",
+    "title": "Tonight’s Game",
+    "subtitle": "Pick the main event",
+    "choices": [
+      ["Overwatch 2", "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg"],
+      ["PUBG", "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg"],
+      ["GTA 5", "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"],
+      ["ARC Raiders", "https://cdn.cloudflare.steamstatic.com/steam/apps/1808500/header.jpg"],
+      ["HALO Infinite", "https://cdn.cloudflare.steamstatic.com/steam/apps/1240440/header.jpg"],
+      ["Dealer’s Choice", "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80"]
+    ]
+  },
+  {
+    "id": "night",
+    "title": "Night Night Wheel",
+    "subtitle": "One more before bed… probably",
+    "choices": [
+      ["Super Battle Golf", "https://cdn.cloudflare.steamstatic.com/steam/apps/3642250/header.jpg"],
+      ["Meccha Chameleon", "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1000&q=80"],
+      ["Backrooms", "https://cdn.cloudflare.steamstatic.com/steam/apps/1943950/header.jpg"],
+      ["Dealer’s Choice", "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=80"]
+    ]
+  }
+]

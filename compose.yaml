@@ -1,0 +1,9 @@
+services:
+  oafg-game-night:
+    build: .
+    container_name: oafg-game-night
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./data:/data
